@@ -1,0 +1,434 @@
+﻿<Window x:Class="lab15_WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab15_WpfApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <FlowDocumentScrollViewer x:Name="docViewer">
+            <FlowDocument>
+                <Paragraph>
+                    <Bold>
+                        <Hyperlink NavigateUri="https://1000.menu/cooking/24979-borsch-klassicheskii-s-govyadinoi">Борщ классический с говядиной</Hyperlink>
+                    </Bold>
+                    </Paragraph>
+                <List MarkerStyle="Box">
+                    <ListItem>
+                        <Paragraph>
+                            Вода 2.5 л.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Говядина 400 гр.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Капуста 400 гр.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Картошка 300 гр.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Лук 1 шт.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Чеснок 3 зубч.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Лавровый лист 2 шт.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Уксус 1 стол.л.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Перец черный молотый по вкусу
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Соль по вкусу
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Морковь 1 шт.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Свекла 1 шт.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Томатная паста 4 стол.л.
+                        </Paragraph>
+                    </ListItem>
+                    <ListItem>
+                        <Paragraph>
+                            Растительное масло 2 стол.л.
+                        </Paragraph>
+                    </ListItem>
+                </List>
+                <Paragraph>
+                    <Italic>
+                        Общее время приготовления: 2 ч 15 мин
+                    </Italic>
+                </Paragraph>
+                <Section FontSize="14">
+                    <Table>
+                    <Table.Columns>
+                        <TableColumn Width="0.5*"/>
+                        <TableColumn Width="*"/>
+                        <TableColumn Width="2*"/>
+                        </Table.Columns>
+                    <TableRowGroup>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    № Шага
+                                </Paragraph>
+                            </TableCell>
+                                <TableCell>
+                                    <Paragraph>
+                                        
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell>
+                                <Paragraph>
+                                    Описание
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    1
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/1.jpg"/>
+                                </Paragraph>                                    
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Как сварить классический борщ с говядиной? Подготовьте все необходимые ингредиенты для борща. Для более наваристого бульона лучше возьмите говядину на кости. Картошку хорошо помойте и очистите. Чтобы клубни не потемнели, залейте их водой на время варки бульона. Если вы любите более жидкий борщ - количество воды можно увеличить.
+                                </Paragraph>
+                            </TableCell>
+                            </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    2
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/2.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Луковицу очистите. Я использую луковицу целиком и выбрасываю в самом конце варки. Но вообще в борщ лук добавляют в зажарку со свеклой и морковью. Его нужно порезать мелкими кубиками. А можно использовать сразу две луковицы - одну для бульона, а вторую в зажарку.
+                                </Paragraph>
+                        </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    3
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/3.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Говядину промойте и выложите в кастрюлю вместе с целой луковицей (если не добавляете лук в зажарку). Влейте воду и поставьте кастрюлю на средний огонь. Доведите до кипения и варите на среднем огне до готовности мяса около одного часа, снимая пену. Время варки будет зависеть от того, какой у вас размером кусок мяса, от какой он части туши и от возраста животного.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    4
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/4.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Пока варится бульон, картофель нарежьте средними кубиками.
+                                </Paragraph>
+                        </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    5
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/5.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Кочан капусты освободите от самых верхних листьев, вырежьте кочерыжку. Капусту мелко нашинкуйте.
+                                </Paragraph>
+                        </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    6
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/6.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Мясо выньте из бульона, охладите и нарежьте небольшими кусочками.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    7
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/7.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    В бульон добавьте нашинкованную капусту и картофель. Доведите бульон до кипения и варите на среднем огне 10-15 минут.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    8
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/8.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Подготовьте необходимые ингредиенты для зажарки. Как сделать зажарку? Подготовьте продукты для нее. Свеклу и морковь помойте и очистите от кожицы. Томатную пасту можете заменить на кетчуп или 1-2 свежих помидора. Если используете свежие помидоры, то снимите с них шкурку. Для этого надрежьте их крест на крест, ошпарьте кипятком, а потом положите в холодную воду. После этого кожицу будет очень легко снять. Затем мякоть натрите на мелкой терке.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    9
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/9.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Свеклу натрите на крупной терке.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    10
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/10.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Морковь также натрите на крупной терке.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    11
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/11.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    В сковороде разогрейте на небольшом огне растительное масло. Выложите морковь, свеклу и томатную пасту. Если в зажарке используете лук, нужно добавить его вместе со всеми овощами.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    12
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/12.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Тушите зажарку на медленном огне 5-7 минут, перемешивая.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    13
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/13.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Переложите зажарку в кастрюлю и перемешайте. Борщ сразу же приобретет яркий рубиновый цвет. Залог красивого яркого красного цвета борща - в цвете самой свеклы, а также во времени варки. Если свеклу долго тушить, а потом варить, она становится прозрачной, а борщ приобретает бледный рыжий цвет. Еще важны пропорции свеклы и воды: если воды много, а свеколка небольшая, то ее не хватит, чтобы как следует закрасить весь бульон.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    14
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/14.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Верните в кастрюлю говядину. Влейте уксус. Уксус можете заменить на сок 1/2 лимона или 1/2 ч. л. лимонной кислоты. В любом случае необходимо добавить в борщ какую-то кислоту: так сохраняется его яркий цвет и сам борщ приобретает легкую кислинку. Добавьте лавровые листья, соль и перец. Перемешайте еще раз и варите до готовности овощей еще примерно 10-15 минут.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    15
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/15.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Зубчики чеснока очистите и пропустите через пресс.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    16
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/16.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Заправьте борщ измельченным чесноком и уберите кастрюлю с огня. Я обычно оставляю кастрюлю на остывающей конфорке.
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>
+                                <Paragraph>
+                                    17
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    <Image Source="Data/17.jpg"/>
+                                </Paragraph>
+                            </TableCell>
+                            <TableCell>
+                                <Paragraph>
+                                    Накройте кастрюлю крышкой и дайте борщу настояться 10-15 минут. Затем разлейте по тарелкам и подавайте к столу со сметаной и черным хлебом. Приятного аппетита!
+                                </Paragraph>
+                            </TableCell>
+                        </TableRow>
+                    </TableRowGroup>
+                </Table>
+                </Section>
+                <Paragraph>
+                    Важно! Независимо от того, указано количество воды для супа в рецепте или нет, лучше всего ориентироваться на собственные предпочтения (густой или более жидкий суп вы любите), а также на размер своей кастрюли и продукты, взятые для приготовления. Не забывайте, что у автора свой взгляд на количество мяса, картофеля, крупы и других ингредиентов в супе, который может не совпасть с вашим.  На практике это означает, что если вы готовите в первый раз, не стоит варить сразу целую кастрюлю. Сделайте суп для дегустации - на одного-двух человек. Для этого уменьшите количество всех ингредиентов по рецепту до 1-2 порций, а количество воды возьмите из расчёта: от одного стакана на порцию - если суп планируется очень густой,  до 1,5-2 стаканов - если более жидкий. Не забудьте учесть, что часть жидкости в процессе приготовления выкипит. Продегустировав небольшую порцию супа, вы сможете отрегулировать как количество жидкости, так и пропорции ингредиентов по вашему вкусу. В дальнейшем, как и большинство опытных хозяек, вы сможете наливать воду для супа и закладывать ингредиенты “на глазок”.
+                Корнеплоды лучше всего мыть щеткой или жесткой губкой под струёй проточной воды.
+                Для приготовления лучше использовать нейтральную по вкусу фильтрованную или бутилированную воду. Если же вы используете воду из-под крана, имейте в виду, что она может придать блюду неприятный характерный привкус.
+                </Paragraph>
+                <BlockUIContainer>
+                    <StackPanel>
+                        <TextBlock Text="Нажми, если нравится рецепт"/>
+                        <Button Content="Нравится"/>
+                    </StackPanel>
+                </BlockUIContainer>
+            </FlowDocument>
+        </FlowDocumentScrollViewer>
+        <StackPanel Grid.Row="1" Orientation="Horizontal">
+            <Button Content="Открыть" Width="100" Click="Button_Click_2"/>
+            <Button Content="Сохранить" Width="100" Click="Button_Click_1"/>
+            <Button Content="Очистить" Width="100" Click="Button_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
